@@ -1,0 +1,111 @@
+VERSION = 1,
+
+option TokenTime.FirstDelayMinutes
+{
+    type = integer,
+    min = 1,
+    max = 180,
+    default = 3,
+    page = TokenTime,
+    translation = TokenTime_FirstDelayMinutes,
+}
+
+option TokenTime.WarningMinutes
+{
+    type = integer,
+    min = 1,
+    max = 30,
+    default = 5,
+    page = TokenTime,
+    translation = TokenTime_WarningMinutes,
+}
+
+option TokenTime.StayMinutes
+{
+    type = integer,
+    min = 5,
+    max = 180,
+    default = 20,
+    page = TokenTime,
+    translation = TokenTime_StayMinutes,
+}
+
+option TokenTime.IntervalMinMinutes
+{
+    type = integer,
+    min = 10,
+    max = 240,
+    default = 40,
+    page = TokenTime,
+    translation = TokenTime_IntervalMinMinutes,
+}
+
+option TokenTime.IntervalMaxMinutes
+{
+    type = integer,
+    min = 10,
+    max = 360,
+    default = 55,
+    page = TokenTime,
+    translation = TokenTime_IntervalMaxMinutes,
+}
+
+option TokenTime.TalkRange
+{
+    type = integer,
+    min = 2,
+    max = 10,
+    default = 5,
+    page = TokenTime,
+    translation = TokenTime_TalkRange,
+}
+
+option TokenTime.GrowHours
+{
+    type = integer,
+    min = 6,
+    max = 240,
+    default = 24,
+    page = TokenTime,
+    translation = TokenTime_GrowHours,
+}
+
+option TokenTime.BrickSize
+{
+    type = integer,
+    min = 5,
+    max = 20,
+    default = 10,
+    page = TokenTime,
+    translation = TokenTime_BrickSize,
+}
+
+option TokenTime.SeedPrice
+{
+    type = integer,
+    min = 1,
+    max = 100,
+    default = 12,
+    page = TokenTime,
+    translation = TokenTime_SeedPrice,
+}
+
+option TokenTime.PapersPrice
+{
+    type = integer,
+    min = 1,
+    max = 50,
+    default = 5,
+    page = TokenTime,
+    translation = TokenTime_PapersPrice,
+}
+
+option TokenTime.BrickPrice
+{
+    type = integer,
+    min = 5,
+    max = 200,
+    default = 40,
+    page = TokenTime,
+    translation = TokenTime_BrickPrice,
+}

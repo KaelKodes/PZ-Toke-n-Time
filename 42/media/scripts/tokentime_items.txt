@@ -1,0 +1,110 @@
+module TokenTime
+{
+    item SourDieselSeed
+    {
+        DisplayCategory = Gardening,
+        ItemType = base:normal,
+        Icon = Seeds_Generic,
+        Weight = 0.02,
+        WorldStaticModel = Seeds_Generic,
+        Tags = base:isseed,
+    }
+
+    item NorthernLightsSeed
+    {
+        DisplayCategory = Gardening,
+        ItemType = base:normal,
+        Icon = Seeds_Generic,
+        Weight = 0.02,
+        WorldStaticModel = Seeds_Generic,
+        Tags = base:isseed,
+    }
+
+    item SkunkSeed
+    {
+        DisplayCategory = Gardening,
+        ItemType = base:normal,
+        Icon = Seeds_Generic,
+        Weight = 0.02,
+        WorldStaticModel = Seeds_Generic,
+        Tags = base:isseed,
+    }
+
+    item GranddaddyPurpleSeed
+    {
+        DisplayCategory = Gardening,
+        ItemType = base:normal,
+        Icon = Seeds_Generic,
+        Weight = 0.02,
+        WorldStaticModel = Seeds_Generic,
+        Tags = base:isseed,
+    }
+
+    item FreshBud
+    {
+        DisplayCategory = Gardening,
+        ItemType = base:normal,
+        Icon = IndustrialHemp,
+        Weight = 0.1,
+        WorldStaticModel = HempBundle,
+    }
+
+    item DriedBud
+    {
+        DisplayCategory = Gardening,
+        ItemType = base:normal,
+        Icon = IndustrialHemp_Dried,
+        Weight = 0.05,
+        WorldStaticModel = HempBundleDried,
+    }
+
+    item MixedBud
+    {
+        DisplayCategory = Gardening,
+        ItemType = base:normal,
+        Icon = IndustrialHemp_Dried,
+        Weight = 0.05,
+        WorldStaticModel = HempBundleDried,
+    }
+
+    item BaggedBud
+    {
+        DisplayCategory = Gardening,
+        ItemType = base:normal,
+        Icon = IndustrialHemp_Dried,
+        Weight = 0.06,
+        WorldStaticModel = HempBundleDried,
+    }
+
+    item Brick
+    {
+        DisplayCategory = Gardening,
+        ItemType = base:normal,
+        Icon = IndustrialHemp_Dried,
+        Weight = 0.5,
+        WorldStaticModel = HempBundleDried,
+    }
+
+    item Joint
+    {
+        DisplayCategory = Gardening,
+        ItemType = base:food,
+        Weight = 0.01,
+        Icon = CigaretteRolled,
+        CantBeFrozen = true,
+        CustomContextMenu = Smoke,
+        EatType = Cigarettes,
+        OnEat = TT.onEatJoint,
+        RequireInHandOrInventory = Base.CandleLit/Base.Matches/Base.Matchbox/Base.LighterDisposable/Base.Lighter/Base.LighterBBQ/Base.Lighter_Battery,
+        HungerChange = 0.0,
+        StaticModel = CigaretteRolled_Lit,
+        WorldStaticModel = CigaretteRolled,
+        CustomEatSound = ,
+        Tags = base:useall;base:smokable,
+        Eattime = 460,
+        FoodSicknessChange = 8,
+        InverseCoughProbability = 8,
+        InverseCoughProbabilitySmoker = 3,
+        Tooltip = Tooltip_TT_Joint,
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "Sandbox_TokenTime": "Toke'n Time",
+    "Sandbox_TokenTime_FirstDelayMinutes": "Minutes until the first seed merchant warning",
+    "Sandbox_TokenTime_WarningMinutes": "Warning minutes before the seed merchant arrives",
+    "Sandbox_TokenTime_StayMinutes": "Minutes the seed merchant stays on site",
+    "Sandbox_TokenTime_IntervalMinMinutes": "Minimum minutes away before the next seed merchant",
+    "Sandbox_TokenTime_IntervalMaxMinutes": "Maximum minutes away before the next seed merchant",
+    "Sandbox_TokenTime_TalkRange": "Talk range in tiles",
+    "Sandbox_TokenTime_GrowHours": "Hours per cannabis growth stage",
+    "Sandbox_TokenTime_BrickSize": "Dried portions needed to press one brick",
+    "Sandbox_TokenTime_SeedPrice": "Merchant price for one seed packet",
+    "Sandbox_TokenTime_PapersPrice": "Merchant price for one pack of rolling papers",
+    "Sandbox_TokenTime_BrickPrice": "Base merchant price for one plain brick"
+}

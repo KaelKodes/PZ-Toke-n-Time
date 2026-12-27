@@ -1,0 +1,8 @@
+name=Toke'n Time
+id=TokenTime
+author=KaelKodes
+description=Grow four strains, dry and mix the harvest, bag it for the black market, or press bricks for the weed merchant, who keeps a separate farm-road schedule.
+require=WanderingQuartermasters
+modversion=1.1.0
+versionMin=42.0
+poster=poster.png
